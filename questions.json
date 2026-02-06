@@ -1,0 +1,281 @@
+{
+    "english": [
+        {
+            "question": "What year was Minecraft released?",
+            "options": ["2009", "2010", "2011", "2012"],
+            "correct": 0
+        },
+        {
+            "question": "Which game series features the character Master Chief?",
+            "options": ["Call of Duty", "Halo", "Destiny", "Titanfall"],
+            "correct": 1
+        },
+        {
+            "question": "What is the best-selling video game of all time?",
+            "options": ["Tetris", "Minecraft", "GTA V", "Wii Sports"],
+            "correct": 1
+        },
+        {
+            "question": "In which game would you find the character 'Ezio Auditore'?",
+            "options": ["Assassin's Creed", "God of War", "Dark Souls", "Witcher"],
+            "correct": 0
+        },
+        {
+            "question": "What company developed Fortnite?",
+            "options": ["Activision", "Epic Games", "Riot Games", "Blizzard"],
+            "correct": 1
+        },
+        {
+            "question": "Which game features the Battle Royale mode 'Warzone'?",
+            "options": ["Battlefield", "Apex Legends", "Call of Duty", "PUBG"],
+            "correct": 2
+        },
+        {
+            "question": "What is the main currency in Roblox?",
+            "options": ["V-Bucks", "Robux", "Coins", "Credits"],
+            "correct": 1
+        },
+        {
+            "question": "Which game series is known for the phrase 'It's-a me, Mario!'?",
+            "options": ["Sonic", "Super Mario", "Donkey Kong", "Kirby"],
+            "correct": 1
+        },
+        {
+            "question": "What year was the first PlayStation console released?",
+            "options": ["1994", "1995", "1996", "1997"],
+            "correct": 0
+        },
+        {
+            "question": "Which game features characters like Pikachu and Charizard?",
+            "options": ["Digimon", "Pokemon", "Yo-kai Watch", "Monster Hunter"],
+            "correct": 1
+        },
+        {
+            "question": "What is the maximum level in Among Us?",
+            "options": ["50", "99", "100", "No level system"],
+            "correct": 3
+        },
+        {
+            "question": "Which game has a mode called 'Creative Mode'?",
+            "options": ["Minecraft", "Terraria", "Roblox", "All of the above"],
+            "correct": 3
+        },
+        {
+            "question": "Who is the main antagonist in The Legend of Zelda series?",
+            "options": ["Bowser", "Ganondorf", "Sephiroth", "Ridley"],
+            "correct": 1
+        },
+        {
+            "question": "What game popularized the Battle Royale genre?",
+            "options": ["Fortnite", "PUBG", "Apex Legends", "H1Z1"],
+            "correct": 1
+        },
+        {
+            "question": "Which company owns League of Legends?",
+            "options": ["Tencent", "Riot Games", "Valve", "Blizzard"],
+            "correct": 1
+        },
+        {
+            "question": "What is the name of the main character in God of War?",
+            "options": ["Zeus", "Kratos", "Ares", "Hercules"],
+            "correct": 1
+        },
+        {
+            "question": "Which game features the character 'Steve'?",
+            "options": ["Terraria", "Minecraft", "Roblox", "Fortnite"],
+            "correct": 1
+        },
+        {
+            "question": "What is the default game mode in Fortnite?",
+            "options": ["Battle Royale", "Creative", "Save the World", "Team Rumble"],
+            "correct": 0
+        },
+        {
+            "question": "Which game has the tagline 'Gotta catch 'em all'?",
+            "options": ["Digimon", "Pokemon", "Monster Hunter", "Yo-kai Watch"],
+            "correct": 1
+        },
+        {
+            "question": "What company created the game Valorant?",
+            "options": ["Valve", "Riot Games", "Blizzard", "Epic Games"],
+            "correct": 1
+        },
+        {
+            "question": "In Apex Legends, what is the name of the island where the game takes place?",
+            "options": ["King's Canyon", "World's Edge", "Olympus", "All of the above"],
+            "correct": 3
+        },
+        {
+            "question": "What is the maximum number of players in a standard Fortnite Battle Royale match?",
+            "options": ["50", "100", "150", "200"],
+            "correct": 1
+        },
+        {
+            "question": "Which game franchise includes 'Black Ops' and 'Modern Warfare'?",
+            "options": ["Battlefield", "Call of Duty", "Medal of Honor", "Counter-Strike"],
+            "correct": 1
+        },
+        {
+            "question": "What is the name of the cube-shaped world in Minecraft?",
+            "options": ["Overworld", "The End", "Nether", "All are part of it"],
+            "correct": 3
+        },
+        {
+            "question": "Which game features the character 'Sonic'?",
+            "options": ["Sonic the Hedgehog", "Mario Kart", "Crash Bandicoot", "Spyro"],
+            "correct": 0
+        }
+    ],
+    "arabic": [
+        {
+            "question": "في أي عام تم إصدار لعبة ماينكرافت؟",
+            "options": ["2009", "2010", "2011", "2012"],
+            "correct": 0
+        },
+        {
+            "question": "أي سلسلة ألعاب تحتوي على شخصية Master Chief؟",
+            "options": ["Call of Duty", "Halo", "Destiny", "Titanfall"],
+            "correct": 1
+        },
+        {
+            "question": "ما هي اللعبة الأكثر مبيعاً في التاريخ؟",
+            "options": ["Tetris", "Minecraft", "GTA V", "Wii Sports"],
+            "correct": 1
+        },
+        {
+            "question": "في أي لعبة تجد شخصية 'إيزيو أوديتوري'؟",
+            "options": ["Assassin's Creed", "God of War", "Dark Souls", "Witcher"],
+            "correct": 0
+        },
+        {
+            "question": "أي شركة طورت لعبة فورتنايت؟",
+            "options": ["Activision", "Epic Games", "Riot Games", "Blizzard"],
+            "correct": 1
+        },
+        {
+            "question": "أي لعبة تحتوي على وضع Battle Royale يسمى 'Warzone'؟",
+            "options": ["Battlefield", "Apex Legends", "Call of Duty", "PUBG"],
+            "correct": 2
+        },
+        {
+            "question": "ما هي العملة الرئيسية في لعبة Roblox؟",
+            "options": ["V-Bucks", "Robux", "Coins", "Credits"],
+            "correct": 1
+        },
+        {
+            "question": "أي سلسلة ألعاب معروفة بعبارة 'It's-a me, Mario!'؟",
+            "options": ["Sonic", "Super Mario", "Donkey Kong", "Kirby"],
+            "correct": 1
+        },
+        {
+            "question": "في أي عام تم إصدار أول جهاز PlayStation؟",
+            "options": ["1994", "1995", "1996", "1997"],
+            "correct": 0
+        },
+        {
+            "question": "أي لعبة تحتوي على شخصيات مثل بيكاتشو وتشاريزارد؟",
+            "options": ["Digimon", "Pokemon", "Yo-kai Watch", "Monster Hunter"],
+            "correct": 1
+        },
+        {
+            "question": "ما هو أقصى مستوى في لعبة Among Us؟",
+            "options": ["50", "99", "100", "لا يوجد نظام مستويات"],
+            "correct": 3
+        },
+        {
+            "question": "أي لعبة لديها وضع يسمى 'Creative Mode'؟",
+            "options": ["Minecraft", "Terraria", "Roblox", "جميع ما سبق"],
+            "correct": 3
+        },
+        {
+            "question": "من هو الشرير الرئيسي في سلسلة The Legend of Zelda؟",
+            "options": ["Bowser", "Ganondorf", "Sephiroth", "Ridley"],
+            "correct": 1
+        },
+        {
+            "question": "أي لعبة جعلت نوع Battle Royale مشهوراً؟",
+            "options": ["Fortnite", "PUBG", "Apex Legends", "H1Z1"],
+            "correct": 1
+        },
+        {
+            "question": "أي شركة تملك لعبة League of Legends؟",
+            "options": ["Tencent", "Riot Games", "Valve", "Blizzard"],
+            "correct": 1
+        },
+        {
+            "question": "ما هو اسم الشخصية الرئيسية في لعبة God of War؟",
+            "options": ["Zeus", "Kratos", "Ares", "Hercules"],
+            "correct": 1
+        },
+        {
+            "question": "أي لعبة تحتوي على شخصية اسمها 'Steve'؟",
+            "options": ["Terraria", "Minecraft", "Roblox", "Fortnite"],
+            "correct": 1
+        },
+        {
+            "question": "ما هو الوضع الافتراضي في لعبة Fortnite؟",
+            "options": ["Battle Royale", "Creative", "Save the World", "Team Rumble"],
+            "correct": 0
+        },
+        {
+            "question": "أي لعبة لديها شعار 'Gotta catch 'em all'؟",
+            "options": ["Digimon", "Pokemon", "Monster Hunter", "Yo-kai Watch"],
+            "correct": 1
+        },
+        {
+            "question": "أي شركة أنشأت لعبة Valorant؟",
+            "options": ["Valve", "Riot Games", "Blizzard", "Epic Games"],
+            "correct": 1
+        },
+        {
+            "question": "في لعبة Apex Legends، ما اسم الجزيرة التي تجري فيها اللعبة؟",
+            "options": ["King's Canyon", "World's Edge", "Olympus", "جميع ما سبق"],
+            "correct": 3
+        },
+        {
+            "question": "ما هو الحد الأقصى لعدد اللاعبين في مباراة Fortnite Battle Royale القياسية؟",
+            "options": ["50", "100", "150", "200"],
+            "correct": 1
+        },
+        {
+            "question": "أي سلسلة ألعاب تتضمن 'Black Ops' و 'Modern Warfare'؟",
+            "options": ["Battlefield", "Call of Duty", "Medal of Honor", "Counter-Strike"],
+            "correct": 1
+        },
+        {
+            "question": "ما هو اسم العالم المكعب في Minecraft؟",
+            "options": ["Overworld", "The End", "Nether", "كلهم جزء منه"],
+            "correct": 3
+        },
+        {
+            "question": "أي لعبة تحتوي على شخصية 'Sonic'؟",
+            "options": ["Sonic the Hedgehog", "Mario Kart", "Crash Bandicoot", "Spyro"],
+            "correct": 0
+        },
+        {
+            "question": "ما اسم اللعبة التي تحتوي على شخصية 'Link'؟",
+            "options": ["Final Fantasy", "The Legend of Zelda", "Fire Emblem", "Dragon Quest"],
+            "correct": 1
+        },
+        {
+            "question": "في أي لعبة يمكنك بناء وتدمير كل شيء بمكعبات؟",
+            "options": ["Roblox", "Minecraft", "Terraria", "كل ما سبق"],
+            "correct": 3
+        },
+        {
+            "question": "ما هي اللعبة التي تحتوي على شخصيات 'Impostor' و 'Crewmate'؟",
+            "options": ["Among Us", "Fall Guys", "Fortnite", "Roblox"],
+            "correct": 0
+        },
+        {
+            "question": "أي لعبة مشهورة بوضع 'Creative Mode' و 'Survival Mode'؟",
+            "options": ["Terraria", "Minecraft", "Roblox", "جميع ما سبق"],
+            "correct": 1
+        },
+        {
+            "question": "ما هو اسم العملة في لعبة Fortnite؟",
+            "options": ["V-Bucks", "Robux", "Minecoins", "Credits"],
+            "correct": 0
+        }
+    ]
+}
